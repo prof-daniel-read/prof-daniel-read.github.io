@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <title>Nudgeathon · Daniel Read</title>
+  <meta name="description" content="Professor of Behavioural Science, Warwick Business School">
+  <script>
+    // Runs before paint: theme (saved choice, else OS setting) and first-visit animation flag.
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try {
+        t = localStorage.getItem('theme');
+        if (!sessionStorage.getItem('seen')) { d.classList.add('first-visit'); sessionStorage.setItem('seen', '1'); }
+      } catch (e) {}
+      d.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="layout">
+  <!-- Sidebar: identical on every page except which link has aria-current="page" -->
+  <header class="sidebar">
+    <a class="id" href="/">
+      <img class="avatar" src="/assets/img/daniel-read.webp" alt="" width="56" height="56">
+      <span class="name">Daniel Read</span>
+    </a>
+    <p class="role">Professor of Behavioural Science<br>Warwick Business School</p>
+    <nav aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/publications/">Publications</a>
+      <a href="/nudgeathon/" aria-current="page">Nudgeathon</a>
+      <a href="/cv/">CV</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:daniel.read@wbs.ac.uk" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a href="https://orcid.org/0000-0001-6672-9310" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 10.5V17M8 7.5v.01M11.5 7.5h2a4.75 4.75 0 0 1 0 9.5h-2z"/></svg></a>
+      <a href="https://www.linkedin.com/in/daniel-read-80b93a38/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10.5V17M7.5 7.5v.01M11.5 17v-6.5M11.5 13.5a3 3 0 0 1 6 0V17"/></svg></a>
+      <a href="/assets/cv.pdf" aria-label="CV (PDF)" title="CV (PDF)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></a>
+    </div>
+    <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main id="content">
+    <img class="page-logo" src="/assets/img/nudgeathon-logo.webp" alt="Nudgeathon logo" width="214" height="44">
+    <h1>Nudgeathon</h1>
+    <p>I am a co-founder, with Umar Taj, <a href="https://www.gibs.co.za/faculty/204415-nobulali-dangazele">Nobulali Dangazele</a> and <a href="https://www.juliakolodko.com/about">Julia Kolodko</a>, of the Nudgeathon, developed in the Behavioural Science Group at Warwick Business School in 2015. A Nudgeathon is a short, intensive competition in which teams draw on behavioural science, design thinking and drama theory to devise practical solutions to a behavioural problem set by a partner organisation. More than three dozen Nudgeathons have since been run across four continents, including events in the UK, Australia, Mexico, China, Sweden, Kuwait and South Africa.</p>
+    <p>Challenges have included helping people save more, stopping celebratory gunfire in Lebanon, preventing stroke in patients with atrial fibrillation, increasing access to HIV pre-exposure prophylaxis (PrEP), encouraging women of childbearing age to take folic acid, improving hand hygiene in hospitals, reducing litter, and saving energy on campus.</p>
+    <h2>Events</h2>
+    <dl class="cv">
+      <dt>2015</dt><dd>First Nudgeathon, Warwick Business School, with the consumer organisation Which?</dd>
+      <dt>2015</dt><dd>Second Nudgeathon, WBS London at The Shard: a healthcare challenge developed with the Behavioural Insights Team, supported by #ogilvychange.</dd>
+      <dt>2017</dt><dd>Third Nudgeathon, Warwick: using behavioural science to save energy, with i-STUTE.</dd>
+      <dt>2017</dt><dd>Convenor, “Running a Nudgeathon”, Behavioural Science &amp; Public Policy Workshop, University of Warwick.</dd>
+      <dt>2017</dt><dd>Judge, Australia’s first Nudgeathon, Queensland University of Technology, with the Behavioural Economics Team of the Australian Government (BETA).</dd>
+      <dt>2017</dt><dd>Mexico’s first Nudgeathon, UNAM, Mexico City: reducing bottled-water consumption on campus.</dd>
+      <dt>2021</dt><dd>Hand-hygiene Nudgeathon: a one-day workshop with hospital infection-prevention and quality-improvement staff to co-design interventions that increase hand hygiene, funded by the Health Foundation (published as Patel et al., 2021).</dd>
+      <dt>2024</dt><dd>Warwick Nudgeathon 2024, Warwick Business School.</dd>
+    </dl>
+    <h2>Related publications</h2>
+    <ul class="pubs">
+      <li>Tran, J., Vlaev, I., Read, D., Schmidtke, K. A., Chow, E. P., Lee, D., &amp; Ong, J. J. (2023). A qualitative evaluation of a nudgeathon event for the co-design of sexual health campaign images targeting overseas-born men who have sex with men. <em>Sexual Health</em>, 20(2), 158–163. <a href="https://doi.org/10.1071/sh22125">DOI</a></li>
+      <li>Patel, K., Schmidtke, K. A., Taj, U., Dangazele, N., Read, D., &amp; Vlaev, I. (2021). Co-designing theoretically informed, conceptual prototypes for interventions to increase hand hygiene in hospital settings: A case study. <em>Design for Health</em>, 5(3), 313–329. <a href="https://doi.org/10.1080/24735132.2022.2031791">DOI</a></li>
+      <li>Ong, J. J., Chow, E. P., Read, D., Taj, U., Lee, D., &amp; Vlaev, I. (2020). Nudgeathons to control HIV: Designing strategies using behavioural economics. <em>AIDS</em>, 34(15), 2337–2340. <a href="https://doi.org/10.1097/qad.0000000000002693">DOI</a></li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
